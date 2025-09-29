@@ -1,0 +1,89 @@
+MOBILE ACCESS INSTRUCTIONS
+==========================
+
+METHOD 1: DIRECT FILE TRANSFER (Easiest)
+========================================
+
+Step 1: Copy to Mobile Device
+- Copy trading_dashboard.html from this folder to your phone
+- Use USB cable, email, or cloud storage
+
+Step 2: Open on Mobile
+- Open file manager on your phone
+- Navigate to the HTML file
+- Tap to open in mobile browser
+
+METHOD 2: CLOUD STORAGE (Recommended)
+=====================================
+
+Google Drive:
+1. Upload trading_dashboard.html to Google Drive
+2. Open Google Drive app on mobile
+3. Tap the file to open in browser
+
+OneDrive:
+1. Upload trading_dashboard.html to OneDrive
+2. Open OneDrive app on mobile
+3. Tap the file to open in browser
+
+METHOD 3: EMAIL ATTACHMENT
+===========================
+
+1. Email trading_dashboard.html to yourself
+2. Open email on mobile
+3. Download attachment
+4. Open in mobile browser
+
+MOBILE FEATURES
+===============
+
+RESPONSIVE DESIGN: Automatically adapts to all screen sizes
+TOUCH-FRIENDLY: Optimized for mobile interactions
+INTERACTIVE CHARTS: Work perfectly on mobile
+CALENDAR VIEW: Optimized for touch
+REAL DATA: All data from your Google Sheets
+
+BROWSER COMPATIBILITY
+=====================
+
+SUPPORTED:
+- Chrome Mobile
+- Safari (iOS)
+- Firefox Mobile
+- Samsung Internet
+- Edge Mobile
+
+TOUCH INTERACTIONS
+==================
+
+- Tap calendar days for trading details
+- Swipe to scroll through content
+- Pinch to zoom if needed
+- Touch-friendly hover effects
+
+REFRESHING DATA ON MOBILE
+=========================
+
+To update with latest data:
+1. Run on computer: python scripts/create_standalone_html_dashboard.py
+2. Copy new HTML file to mobile
+3. Replace old file on mobile device
+
+TROUBLESHOOTING
+===============
+
+If dashboard doesn't load:
+- Make sure you're using a modern mobile browser
+- Try different browser (Chrome Mobile recommended)
+- Check file is not corrupted during transfer
+- Ensure stable internet connection for charts
+
+SUCCESS INDICATORS
+==================
+
+SUCCESS when you see:
+- Dashboard loads with gradient background
+- Performance cards show your P&L data
+- Charts are interactive and responsive
+- Calendar shows September 2025 with trading day
+- Recent trades table displays your trades

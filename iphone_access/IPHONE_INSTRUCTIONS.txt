@@ -1,0 +1,119 @@
+IPHONE ACCESS INSTRUCTIONS
+==========================
+
+BEST METHOD: ICLOUD DRIVE
+=========================
+
+Step 1: Upload to iCloud Drive
+- Copy trading_dashboard.html to iCloud Drive
+- Can upload via Mac, Windows, or web browser
+
+Step 2: Open on iPhone
+- Open Files app on iPhone
+- Navigate to iCloud Drive
+- Tap trading_dashboard.html
+- Opens directly in Safari
+
+Step 3: Add to Home Screen (Make it feel like a native app)
+- Tap Share button (square with arrow up)
+- Tap "Add to Home Screen"
+- Choose name (e.g., "Trading Dashboard")
+- Tap "Add"
+- Dashboard appears as app icon on home screen
+
+ALTERNATIVE METHOD: EMAIL
+=========================
+
+Step 1: Email to Yourself
+- Email trading_dashboard.html to yourself
+- Open Mail app on iPhone
+- Tap attachment to download
+
+Step 2: Open in Safari
+- Tap downloaded file
+- Opens in Safari automatically
+
+Step 3: Add to Home Screen
+- Follow same steps as above
+
+IPHONE-SPECIFIC FEATURES
+========================
+
+SAFARI OPTIMIZATION:
+- Fully optimized for Safari on iPhone
+- Touch gestures work perfectly
+- Responsive design adapts to iPhone screens
+- Charts render beautifully
+
+ADD TO HOME SCREEN BENEFITS:
+- Opens in full-screen mode (no Safari UI)
+- Looks like a native iPhone app
+- Quick access from home screen
+- Professional app-like experience
+
+TOUCH INTERACTIONS:
+- Tap calendar days for trading details
+- Swipe to scroll through content
+- Pinch to zoom if needed
+- Touch-friendly hover effects
+
+IPHONE SCREEN COMPATIBILITY:
+- iPhone SE: Fully optimized
+- iPhone 12/13/14/15: Fully optimized
+- iPhone Pro/Max: Fully optimized
+- iPad: Also works great
+
+REFRESHING DATA ON IPHONE
+=========================
+
+To update with latest data:
+1. Run on computer: python scripts/create_standalone_html_dashboard.py
+2. Upload new HTML file to iCloud Drive
+3. Open on iPhone to see updated data
+
+TROUBLESHOOTING
+===============
+
+If dashboard doesn't load:
+- Make sure you're using Safari (recommended)
+- Try Chrome Mobile as alternative
+- Check file isn't corrupted during transfer
+
+If charts don't appear:
+- Check internet connection
+- Chart.js loads from CDN
+- Try refreshing the page
+
+If touch interactions don't work:
+- Make sure you're tapping, not just touching
+- Try different pressure
+- Restart Safari if needed
+
+PERFORMANCE TIPS
+================
+
+- Safari on iPhone handles the dashboard excellently
+- Charts load quickly and smoothly
+- Touch interactions are very responsive
+- Battery usage is minimal
+- Full-screen mode works perfectly
+
+QUICK START CHECKLIST
+=====================
+
+1. Upload trading_dashboard.html to iCloud Drive
+2. Open Files app on iPhone
+3. Tap HTML file to open in Safari
+4. Add to Home Screen for app-like experience
+5. Enjoy your professional trading dashboard!
+
+SUCCESS INDICATORS
+==================
+
+SUCCESS when you see:
+- Dashboard loads with gradient background
+- Performance cards show your P&L data
+- Charts are interactive and responsive
+- Calendar shows September 2025 with trading day
+- Recent trades table displays your trades
+- Full-screen mode works when added to home screen
